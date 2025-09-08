@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>SZA's Lana Album | Asanda's Favorite</title>
+    <style>
+      body {
+        background-color: #5a7a8c;
+        padding: 30px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        transition: background-color 0.5s ease;
+      }
+
+      ul,
+      ol {
+        display: inline-block;
+        text-align: left;
+        margin: 0 auto;
+        padding: 0;
+        list-style: none;
+      }
+
+      h1 {
+        color: black;
+        text-align: center;
+        font-size: 36px;
+        margin-bottom: 20px;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+      }
+
+      h2 {
+        color: antiquewhite;
+        margin-top: 40px;
+        font-size: 24px;
+      }
+
+      p {
+        font-family: "Times New Roman", Times, serif;
+        font-size: 18px;
+        line-height: 1.6;
+        text-align: center;
+        margin-bottom: 20px;
+        color: #f5f5f5;
+      }
+
+      img {
+        display: block;
+        margin: 20px auto;
+        border-radius: 10px;
+        box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease;
+      }
+
+      img:hover {
+        transform: scale(1.05);
+      }
+
+      .listen-button {
+        display: inline-block;
+        margin: 15px;
+        padding: 12px 23px;
+        background-color: #7e57c2;
+        border: none;
+        color: white;
+        font-size: 16px;
+        border-radius: 30px;
+        cursor: pointer;
+        box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+        text-decoration: none;
+      }
+
+      .listen-button:hover {
+        background-color: #5e35b1;
+        transform: scale(1.05);
+      }
+
+      .lyric {
+        font-style: italic;
+        font-size: 17px;
+        color: #fff8e1;
+        text-align: center;
+        margin: 20px auto;
+        max-width: 600px;
+        background-color: rgba(255, 255, 255, 0.1);
+        padding: 12px 20px;
+        border-left: 5px solid #ffe082;
+        border-radius: 8px;
+        box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .button-group {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 20px;
+      }
+
+      a {
+        color: #ffe082;
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      a:hover {
+        color: #ffca28;
+        text-decoration: underline;
+      }
+
+      @media (max-width: 600px) {
+        ul,
+        ol {
+          display: block;
+          text-align: center;
+        }
+
+        img {
+          width: 90%;
+        }
+
+        .button-group {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>SZA's Lana Album</h1>
+    <p>
+      This webpage is dedicated to the perfection that is SZA's "Lana" (SOS
+      Deluxe)
+    </p>
+    <p>A true work of art that showcases SZA's incredible versatility!</p>
+
+    <h2>TOP TRACKS</h2>
+    <ul>
+      <li>DIAMOND BOY</li>
+      <li>WHAT DO I DO</li>
+      <li>CRY BABY</li>
+    </ul>
+
+    <h2>OTHER FAN FAVORITES</h2>
+    <ol>
+      <li>30 FOR 30</li>
+      <li>KITCHEN</li>
+      <li>F2F</li>
+    </ol>
+
+    <h2>ICONIC LYRICS</h2>
+    <blockquote class="lyric">
+      "Diamond boy, shining even when it hurts"
+    </blockquote>
+    <blockquote class="lyric">
+      "Kitchen full of silence, I still hear your name"
+    </blockquote>
+    <blockquote class="lyric">"I break, I bend, I bloom again"</blockquote>
+
+    <img
+      src="https://upload.wikimedia.org/wikipedia/en/a/af/SZA_-_Lana_%28SOS_Deluxe%29.png"
+      width="300"
+      alt="SZA Lana Album Cover"
+    />
+
+    <div id="funFact" class="lyric">
+      Click below to get a random Lana fact ✨
+    </div>
+
+    <div class="button-group">
+      <button onclick="showRandomFact()" class="listen-button">
+        Show Fun Fact 💡
+      </button>
+
+      <a
+        href="https://open.spotify.com/album/4sPl0Kjh1nBK1N4X2ZgM5k"
+        target="_blank"
+        class="listen-button"
+      >
+        Listen Now 🎧
+      </a>
+
+      <button onclick="changeBackground()" class="listen-button">
+        Change Background 🌈
+      </button>
+    </div>
+
+    <br />
+    <a href="https://en.wikipedia.org/wiki/Lana_(album)" target="_blank">
+      Learn more about SZA's Lana
+    </a>
+
+    <script>
+      function showRandomFact() {
+        const facts = [
+          "Lana is the deluxe version of SZA's 'SOS' album, released in 2023.",
+          "The album features 7 new tracks not included in the original SOS release.",
+          "F2F is particularly notable for its punk-rock influence, a departure from SZA's usual style.",
+          "SZA described this album as the 'afterparty' to the emotional journey of SOS.",
+          "The artwork was inspired by 90s R&B album covers and vintage film posters.",
+          "Diamond Boy samples 'Diamonds' by Rihanna in its production.",
+          "The album title 'Lana' is 'SOS' upside down, reflecting its relationship to the original album.",
+        ];
+        const randomIndex = Math.floor(Math.random() * facts.length);
+        document.getElementById("funFact").innerText = facts[randomIndex];
+      }
+
+      function changeBackground() {
+        const colors = [
+          "#5a7a8c",
+          "#7e57c2",
+          "#4db6ac",
+          "#ffcc80",
+          "#ff8a65",
+          "#a1887f",
+          "#7986cb",
+          "#9575cd",
+          "#64b5f6",
+        ];
+        const randomColor = colors[Math.floor(Math.random() * colors.length)];
+        document.body.style.backgroundColor = randomColor;
+      }
+    </script>
+  </body>
+</html>
